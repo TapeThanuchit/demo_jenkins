@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-05-10T13:21:21.756547" rpa="false" schemaversion="5">
+<suite id="s1" name="Demo" source="D:\jenkins_robot\test\demo.robot">
+<test id="s1-t1" name="Test demo v" line="2">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-10T13:21:21.807869" level="INFO">${result} = sit</msg>
+<var>${result}</var>
+<arg>${env}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-10T13:21:21.807451" elapsed="0.000459"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-10T13:21:21.808516" level="INFO">${test} = test2</msg>
+<var>${test}</var>
+<arg>${test}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-10T13:21:21.808189" elapsed="0.000359"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>env is ${result} and test is ${test}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-10T13:21:21.808784" elapsed="0.000546"/>
+</kw>
+<status status="PASS" start="2026-05-10T13:21:21.806564" elapsed="0.003079"/>
+</test>
+<status status="PASS" start="2026-05-10T13:21:21.758803" elapsed="0.052765"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Demo" id="s1" pass="1" fail="0" skip="0">Demo</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
